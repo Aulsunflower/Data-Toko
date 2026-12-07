@@ -12,7 +12,6 @@ Ubah Data Penjualan Menjadi Keputusan Bisnis!
 | Menu | Isi |
 |---|---|
 | Beranda | KPI utama, tren, insight otomatis, 4 grafik ringkas |
-| Unggah Data | Unggah CSV/Excel, pemetaan kolom otomatis, validasi, pembersihan, template CSV |
 | Dashboard Penjualan | 8 KPI, tren harian/mingguan/bulanan, perbandingan periode, hari & jam sibuk, metode bayar, kasir, tabel transaksi |
 | Analisis Produk | Peringkat, ABC/Pareto, volume vs margin, treemap, tren produk, rekomendasi |
 | Analisis Keuntungan | Waterfall, margin per bulan/kategori/produk, titik impas, simulasi harga |
@@ -20,13 +19,6 @@ Ubah Data Penjualan Menjadi Keputusan Bisnis!
 | Prediksi Penjualan | Prakiraan 7-90 hari + rentang, skenario, kebutuhan unit per produk, uji akurasi |
 | AI Data Analyst | Tanya-jawab data. Gemini/Groq bila ada API key, mesin aturan lokal bila tidak |
 | Laporan | Unduh PDF, Excel (multi-sheet), HTML siap cetak, CSV |
-
-## Unggah data sendiri
-Buka menu **Unggah Data**. Kolom wajib: `Tanggal Transaksi`, `Nama Produk`, `Jumlah Terjual`, dan
-`Harga Jual` (atau `Total Pendapatan`). Kolom lain bersifat pilihan; semakin lengkap, semakin banyak analisis
-yang aktif (modal -> keuntungan, stok -> analisis stok, waktu -> jam sibuk). Nama kolom tidak harus persis sama
-karena bisa dipetakan manual. Pemisah koma/titik koma/tab, angka `Rp 1.250.000`, dan tanggal `31/12/2026`
-dikenali otomatis. Data hanya hidup di sesi browser dan tidak disimpan. Tombol **Kembali ke data demo** ada di halaman yang sama.
 
 ## AI Data Analyst
 Salin `.env.example` menjadi `.env` lalu isi `GEMINI_API_KEY` atau `GROQ_API_KEY` (atau tempel di Pengaturan AI pada halaman).
