@@ -1,4 +1,4 @@
-# DataKita AI
+# Data Toko
 Ubah Data Penjualan Menjadi Keputusan Bisnis!
 
 ## Menjalankan (Python 3.10+)
